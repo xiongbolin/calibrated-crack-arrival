@@ -1,0 +1,19 @@
+file	derivation	reuse
+.zenodo.json	Public bibliographic metadata furnished by the paper's authors	CC BY 4.0
+CITATION.cff	Public bibliographic metadata furnished by the paper's authors	CC BY 4.0
+FILE_PROVENANCE.tsv	Authors' file-level provenance and rights index	CC BY 4.0
+LICENSE	Standard MIT license notice for original code	MIT license text
+README.md	Authors' usage notes and links to upstream providers	CC BY 4.0
+RIGHTS.md	Author-approved description of licensing scope	CC BY 4.0
+SHA256SUMS.txt	Authors' content integrity manifest	CC BY 4.0
+arrival.py	Author-written integral, calibration and minimax implementation	MIT
+data/crossing_control.csv	Authors' constructed dimensionless four-station example	CC BY 4.0
+data/enclosure.csv	Counts and candidate-order flags computed by the authors for 12,000 FE replays and 96 specimen-prefix pairs	CC BY 4.0
+data/holdout_errors.csv	Authors' calculated per-specimen percentage errors; no original cycle or crack-length histories	CC BY 4.0
+data/joint_observer_scores.csv	Four author-computed forecast scores and inferred increments; no sensor signals or raw optical observations	CC BY 4.0
+data/update_contrasts.csv	Authors' paired forecast errors, intervention contrasts and computed fractional attributions	CC BY 4.0
+finite_test.py	Author-written interval tests and independent quadrature	MIT
+requirements.txt	Authors' recorded numerical dependency versions	CC BY 4.0
+restore_virkler.py	Author-written fetch and conversion script; input is obtained from the credited provider	MIT
+specimen_split.csv	Authors' complete-specimen evaluation assignment	CC BY 4.0
+verify.py	Author-written public verification program	MIT

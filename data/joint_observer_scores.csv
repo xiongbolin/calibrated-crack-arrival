@@ -1,0 +1,5 @@
+case,interface,inferred_increment_mm,future_MAE_mm
+T7,original,-0.31811146247174316,
+T7,segmented,0.060246489745791276,1.879678526305906
+T8,original,-0.06589871684381876,
+T8,segmented,-0.28350214296167797,

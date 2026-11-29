@@ -1,0 +1,46 @@
+{
+  "title": "Reproducibility data and code for calibrated crack-arrival forecasts in riveted joints",
+  "creators": [
+    {
+      "name": "Xiong, Bailin",
+      "affiliation": "Chongqing Jiaotong University",
+      "orcid": "0009-0002-6495-1123"
+    },
+    {
+      "name": "Du, Kai",
+      "affiliation": "Chongqing Jiaotong University"
+    },
+    {
+      "name": "Tang, Jinhui",
+      "affiliation": "Chongqing Jiaotong University"
+    },
+    {
+      "name": "Wang, Renxiang",
+      "affiliation": "Chongqing Jiaotong University"
+    },
+    {
+      "name": "Yin, Hao",
+      "affiliation": "Guangdong University of Technology"
+    },
+    {
+      "name": "Tang, Jiangyang",
+      "affiliation": "Sichuan University of Science & Engineering"
+    },
+    {
+      "name": "Tang, Pengcheng",
+      "affiliation": "Southwest Petroleum University"
+    }
+  ],
+  "description": "Author-generated result tables and methods for calibrated crack-arrival forecasts in riveted joints. This version contains the finite-resistance identity and complete-interval checks, minimax arrival decision, same-node update contrasts, specimen-level forecast errors and the four lap-joint observation outcomes. For the 48 measured specimens the reconstruction script retrieves a fixed experimental object from the credited original provider. Original code uses MIT and derived data use CC BY 4.0.",
+  "upload_type": "software",
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "fracture mechanics",
+    "fatigue crack growth",
+    "riveted joint",
+    "finite element",
+    "calibration",
+    "arrival time"
+  ]
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: Reproducibility data and code for calibrated crack-arrival forecasts in riveted
+  joints
+message: Please cite this version and the original experimental data sources.
+type: software
+authors:
+- family-names: Xiong
+  given-names: Bailin
+  affiliation: Chongqing Jiaotong University
+  orcid: https://orcid.org/0009-0002-6495-1123
+- family-names: Du
+  given-names: Kai
+  affiliation: Chongqing Jiaotong University
+- family-names: Tang
+  given-names: Jinhui
+  affiliation: Chongqing Jiaotong University
+- family-names: Wang
+  given-names: Renxiang
+  affiliation: Chongqing Jiaotong University
+- family-names: Yin
+  given-names: Hao
+  affiliation: Guangdong University of Technology
+- family-names: Tang
+  given-names: Jiangyang
+  affiliation: Sichuan University of Science & Engineering
+- family-names: Tang
+  given-names: Pengcheng
+  affiliation: Southwest Petroleum University
+version: 1.0.0
+repository-code: https://github.com/xiongbolin/calibrated-crack-arrival
+license:
+- MIT
+- CC-BY-4.0
