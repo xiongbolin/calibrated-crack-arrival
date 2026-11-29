@@ -1,0 +1,16 @@
+{
+  "specimens": 6,
+  "sides": 12,
+  "observations": 126,
+  "future_stations": 90,
+  "max_quadrature_relative_error": 6.8833827526759706e-15,
+  "max_uniform_scale_relative_change": 4.440892098500626e-16,
+  "max_independent_score_gap": 2.842170943040401e-14,
+  "same_force_beats_other": 2,
+  "global_mean": {
+    "constant": 104.19990176969493,
+    "fixed_power": 31.653451692654897,
+    "other_force": 37.108911371249036,
+    "same_force": 41.84771062460501
+  }
+}

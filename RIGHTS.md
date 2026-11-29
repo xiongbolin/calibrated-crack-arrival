@@ -1,1 +1,3 @@
 The authors' original software is licensed under the MIT License. Author-generated numerical outputs, tables and documentation are licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Upstream experimental measurements, publications and third-party dependencies retain their own terms. Cite the original data providers when reusing their data.
+
+The Rans thesis, source tables and measured crack-front records are subject to the Carleton University source terms. The institution and original investigators retain their respective rights. The installation directory contains original analysis code and author-derived results.

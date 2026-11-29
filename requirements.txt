@@ -2,3 +2,5 @@ numpy==2.4.6
 pandas==2.3.3
 scipy==1.17.1
 rdata==1.1.0
+PyMuPDF==1.28.0
+requests==2.33.1

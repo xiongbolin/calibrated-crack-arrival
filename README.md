@@ -1,6 +1,6 @@
 # Calibrated crack-arrival forecasts
 
-Code and result tables accompanying *How prefix calibration changes the value of fracture-mechanics updates in riveted-joint crack forecasts*. Citation metadata lists all seven authors.
+Code and result tables accompanying *How early crack calibration changes the predictive value of fracture-mechanics updates in riveted joints*. Citation metadata lists all seven authors.
 
 ## Run the checks
 
@@ -19,3 +19,16 @@ The second route performs 51,072 quadrature comparisons on the two target prefix
 The data directory contains author-calculated diagnostics. Enclosure rows count eligible length stations in each replay. Error rows give the held-out target and mean percentage error in cycles remaining. The four observer rows contain inferred increments and available forecast errors. The synthetic crossing control has four inspection stations. The journal supplements S1–S4 provide the fuller engineering data, solver decks, frozen inputs and reconstruction procedures.
 
 See RIGHTS.md and FILE_PROVENANCE.tsv for reuse conditions and SHA256SUMS.txt for byte-level verification.
+
+## Measured installation-force comparison
+
+The datasets considered here have different observation interfaces. In six countersunk joints at two squeeze forces, crack extents are reconstructed from SEM marker bands. In the 48 Virkler coupons, the crack histories directly supply growth observations. The NASA waveform transfer is a separate, adverse observation test. Paper submission supplements S1–S4 provide the full study-specific materials, including the native solver decks in S1.
+
+To repeat the installed-joint calculations from the original university-held document:
+
+    cd installation
+    python extract.py Rans_2007.pdf --download
+    python replay.py
+    python common_window.py
+
+The extraction requires PyMuPDF and requests as well as the numerical packages. Tables F.1–F.6 in the original thesis each identify one physical joint, two related crack sides and the tabulated cycle coordinates. The university controls access to its original document, which is not redistributed in this release. Source: https://carleton.scholaris.ca/items/3b1544a6-2d3a-4bc0-81b6-d85d00a5a998 . The related peer-reviewed experimental study is https://doi.org/10.1016/j.ijfatigue.2008.08.005 .
