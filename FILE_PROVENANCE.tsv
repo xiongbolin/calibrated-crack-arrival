@@ -15,11 +15,13 @@ data/joint_observer_scores.csv	Four author-computed forecast scores and inferred
 data/update_contrasts.csv	Authors' paired forecast errors, intervention contrasts and computed fractional attributions	CC BY 4.0
 finite_test.py	Author-written interval tests and independent quadrature	MIT
 installation/common_window.py	Author analysis of a shared crack-length interval	MIT
+installation/donor_pair_check.py	Author sensitivity separating equal donor counts from averaging	MIT
 installation/extract.py	Author code to recover N and c1 from the university PDF using readback checks	MIT
 installation/protocol.md	Author-specified specimen holdout protocol	CC BY 4.0
 installation/replay.py	Author whole-joint analysis and independent numerical checks	MIT
 installation/results/common_window.csv	Author interpolation over a shared 1 mm interval	CC BY 4.0
 installation/results/force_summary.csv	Author group means of held-out prediction errors	CC BY 4.0
+installation/results/single_pair_sensitivity.csv	Author-calculated scores without cross-force forecast averaging	CC BY 4.0
 installation/results/specimen_scores.csv	Author-calculated prediction scores per test joint	CC BY 4.0
 installation/results/verification.json	Author numerical checks and aggregate errors	CC BY 4.0
 requirements.txt	Authors' recorded numerical dependency versions	CC BY 4.0
